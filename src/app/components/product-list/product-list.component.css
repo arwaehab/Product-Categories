@@ -1,0 +1,37 @@
+.product-card { overflow: hidden; border-radius: 16px; }
+
+.product-grid .product-thumb {
+    width: 100%;
+    aspect-ratio: 4 / 3;   
+    object-fit: cover;
+    display: block;
+    transition: transform .18s ease, filter .18s ease;
+}
+.myclass{
+    color :dimgrey
+}
+
+.product-card:hover .product-thumb {
+    transform: scale(1.02);
+    filter: brightness(1.04);
+}
+
+.product-grid .card-body {
+    padding: 1.35rem 1.5rem 1.75rem;
+}
+
+.product-card { overflow: hidden; border-radius: 16px; }
+.product-grid .product-thumb {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    display: block;
+    transition: transform .18s ease, filter .18s ease;
+}
+.product-card:hover .product-thumb { transform: scale(1.02); filter: brightness(1.04); }
+.product-grid .card-body { padding: 1.35rem 1.5rem 1.75rem; }
+
+
+.price { color: #853f5b; }
+.btn-view { background: #853f5b; border-color: #815265; color:#fff; }
+.btn-view:hover { background:rgb(85, 86, 86); border-color:rgb(147, 147, 147); }
